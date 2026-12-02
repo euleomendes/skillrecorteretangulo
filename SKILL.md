@@ -126,6 +126,8 @@ python3 scripts/images.py fetch URL PASTA/img/foto.jpg
 
 Todo vídeo leva efeitos, e **sempre gravações reais** (o som de verdade de papel, moeda, clique, ar). Sons sintetizados soam amadores.
 
+Atalho: `.venv/bin/python scripts/autosfx.py VIDEO PASTA` monta o `sfx.json` direto do `scenes.json` com o kit de gravações reais (troca de cena, pílulas, carimbos, imagens, logos, cartões, confete e trocas do Type Wall, no tom do formato). Revise e ajuste à mão se precisar.
+
 - **Kit real** (`sfx/real/`, local): 25 gravações do Freesound em CC0, escolhidas e tratadas (sem silêncio no começo, pico normalizado, sem ruído de fundo). Liste com `python3 scripts/sfx.py kit`. Use primeiro.
 - **Openverse** (online): milhões de gravações reais do Freesound. Busque em inglês quando o kit não tiver o som (`--source openverse`); CC0 por padrão. Abra o resultado antes de usar e evite títulos com cartoon, synth, 8-bit ou game.
 - **uisfx** (`sfx/realsfx/`): sons de interface **sintetizados**. Não use, a menos que o usuário peça esse estilo.

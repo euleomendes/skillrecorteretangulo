@@ -61,6 +61,11 @@
   "hex": "#4285F4",
   "source": "https://www.google.com/chrome"
  },
+ "googlegemini": {
+  "title": "Google Gemini",
+  "hex": "#8E75B2",
+  "source": "https://gemini.google.com"
+ },
  "instagram": {
   "title": "Instagram",
   "hex": "#FF0069",
@@ -81,10 +86,20 @@
   "hex": "#0866FF",
   "source": "https://about.meta.com/brand/resources/facebook/messenger-icon"
  },
+ "mirroir": {
+  "title": "Mirroir",
+  "hex": "#ffffff"
+ },
  "netflix": {
   "title": "Netflix",
   "hex": "#E50914",
   "source": "https://brand.netflix.com/en/assets/logos"
+ },
+ "notebooklm": {
+  "title": "Gemini Notebook",
+  "hex": "#ffffff",
+  "source": "https://apps.apple.com/br/app/gemini-notebook/id6737527615?uo=4",
+  "kind": "app-icon"
  },
  "notion": {
   "title": "Notion",
@@ -110,6 +125,12 @@
   "title": "Pix",
   "hex": "#77B6A8",
   "source": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+ },
+ "reminders": {
+  "title": "Lembretes",
+  "hex": "#ffffff",
+  "source": "https://apps.apple.com/br/app/lembretes/id1108187841?uo=4",
+  "kind": "app-icon"
  },
  "shopify": {
   "title": "Shopify",
